@@ -1,0 +1,23 @@
+# 环境清单模板
+#
+# 正式作业请用命令生成，不要手抄这份：
+#   conda env export --no-builds > environment.yml
+# 生成后记得删掉文件末尾那一行 prefix:（它写着你的绝对路径）。
+#
+# 这份模板只用于「第一次把环境搭起来」——先能装，再导出。
+
+name: aieng
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy>=1.26
+      - pandas>=2.0
+      - scikit-learn>=1.4
+      - matplotlib>=3.8
+      - jupyterlab>=4.0
+      - ipykernel>=6.29

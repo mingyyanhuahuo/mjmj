@@ -1,0 +1,19 @@
+# 数据与模型：体积大、含敏感信息，永不入库
+data/
+outputs/
+*.csv
+*.parquet
+*.pkl
+*.pt
+*.pth
+
+# 环境与密钥
+.env
+*.key
+~$*                    # Office 打开文件时生成的临时锁文件
+.DS_Store
+
+# Python 与 Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

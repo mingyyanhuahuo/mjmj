@@ -1,0 +1,4 @@
+15:30:07 | INFO    | run_id=20261128-153007
+15:30:07 | INFO    | 参数: {'seed': 42, 'test_size': 0.2, 'outdir': WindowsPath('outputs')}
+15:30:12 | INFO    | 测试集准确率 accuracy=0.9667
+15:30:12 | INFO    | 产物已写入 outputs\run-20261128-153007
